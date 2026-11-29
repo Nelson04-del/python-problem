@@ -1,0 +1,23 @@
+print("Nelson Humberto Alarcon Blanco")
+print("codigo 1049413393")
+print("ingenieria electronica")
+# matriz de datos de clientes
+sesiones = [[1, 250, 5],[2, 200, 10],[3, 150, 25],[4, 100, 50],[5, 50, 65]]
+# funsion para clasificar el compromiso
+def clasificar_compromiso(duracion, clics):
+    if duracion > 180 and clics > 8:
+        return "Alto"
+    elif duracion < 60 or clics < 3:
+        return "Bajo"
+    else:
+        return "Medio"
+# generar el informe de resultados
+print("informe de resultados de clientes")
+print("----------------------------------")
+for sesion in sesiones:
+    id_clientes = sesion[0]
+    duracion = sesion[1]
+    clics = sesion[2]
+    clasificacion = clasificar_compromiso(duracion, clics)
+    print("clientes:", id_clientes, "-compromiso", clasificacion)
+    
